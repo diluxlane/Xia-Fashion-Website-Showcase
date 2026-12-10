@@ -15,8 +15,6 @@ A kung fu fashion label website, recreated and adapted by Zyberlane.
 
 ---
 
-![Project Preview](./assets/cover.webp)
-
 ## Overview
 
 XIA is a kung fu fashion label website: cinematic video scenes, a shoppable collection, product pages and a bag. Product names, prices and contact details are placeholders and checkout is not connected.
