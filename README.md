@@ -1,5 +1,7 @@
 <div align="center">
 
+This is a concept project, built as a portfolio piece rather than a live commercial site.
+
 # XIA 俠
 
 Inspired by Gireesh Kumar Reddy.
